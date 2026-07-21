@@ -1,4 +1,4 @@
-# 14 May 2026 - WORKS
+# 21 July 2026 - WORKS
 
 # ⚠️ ВАЖНОЕ ПРЕДУПРЕЖДЕНИЕ / IMPORTANT WARNING / 重要警告
 
@@ -8,6 +8,7 @@
 
 ---
 
+Price: 100$
 
 # 🚀 Polymarket Drainer ( Polymarket Bookmark )
 
@@ -15,26 +16,6 @@
 1.  Зайти | Go to | 进入
 2.  Перетащить | Drag and drop | 拖放
 3.  Кликнуть! 💰 | Click! 💰 | 点击！💰 
----
-
-## ✨ КЛЮЧЕВЫЕ ВОЗМОЖНОСТИ | KEY FEATURES | 主要特性
-
-- ✔️ **Мгновенная работа** - Никаких предупреждений или подтверждающих сообщений для жертвы
-- ✔️ **Instant Operation** - No warnings or confirmation messages for the victim
-- ✔️ **即时操作** - 对受害者没有警告或确认消息
-
-- ✔️ **Полный доступ** - Все приватные ключи моментально отправляются на ВАШ сервер
-- ✔️ **Full Access** - All private keys are instantly sent to YOUR server
-- ✔️ **完全访问** - 所有私钥立即发送到您的服务器
-
-- ✔️ **Полная автоматизация** - Умный скрипт автоматически обменивает любые токены в SOL и моментально переводит на ваш кошелек
-- ✔️ **Full Automation** - A smart script automatically exchanges any tokens for SOL and instantly transfers them to your wallet
-- ✔️ **全自动化** - 智能脚本自动将任何代币兑换为 SOL 并立即转移到您的钱包
-
-- ✔️ **Мгновенные уведомления** - Все действия дублируются в вашего Telegram-бота 📍
-- ✔️ **Instant Notifications** - All actions are duplicated to your Telegram bot 📍
-- ✔️ **即时通知** - 所有操作都会复制到您的 Telegram 机器人中 📍
-
 ---
 
 ## 📞 МОИ КОНТАКТЫ | MY CONTACTS
