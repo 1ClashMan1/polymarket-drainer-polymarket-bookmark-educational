@@ -1,4 +1,4 @@
-# 12 August 2026 - WORKS
+# 10 December - WORKS
 
 # ⚠️ ВАЖНОЕ ПРЕДУПРЕЖДЕНИЕ / IMPORTANT WARNING / 重要警告
 
